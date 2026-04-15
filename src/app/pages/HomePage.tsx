@@ -38,12 +38,21 @@ export default function HomePage() {
       {/* Header */}
       <header className="bg-primary text-primary-foreground shadow-lg">
         <div className="container mx-auto px-4 py-6">
-          <div className="flex items-center gap-3">
-            <Anchor className="w-10 h-10" />
-            <div>
-              <h1 className="text-2xl">MPCF-LC</h1>
-              <p className="text-sm opacity-90">Inventory Management System</p>
+          <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+            <div className="flex items-center gap-3">
+              <Anchor className="w-10 h-10" />
+              <div>
+                <h1 className="text-2xl">MPCF-LC</h1>
+                <p className="text-sm opacity-90">Inventory Management System</p>
+              </div>
             </div>
+            <Button
+              variant="outline"
+              onClick={() => navigate('/admin')}
+              className="self-start md:self-auto"
+            >
+              Admin Portal
+            </Button>
           </div>
         </div>
       </header>
